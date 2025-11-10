@@ -1,0 +1,58 @@
+Starting Nmap 7.80 ( https://nmap.org ) at 2024-01-15 11:00 EST
+Nmap scan report for fileserver.local (192.168.1.10)
+Host is up (0.00015s latency).
+Not shown: 997 closed ports
+PORT    STATE SERVICE     VERSION
+21/tcp  open  ftp         ProFTPD 1.3.5
+139/tcp open  netbios-ssn Samba smbd 3.X - 4.X
+445/tcp open  netbios-ssn Samba smbd 4.7.6-Ubuntu
+
+Nmap scan report for dc01.local (192.168.1.20)
+Host is up (0.00012s latency).
+Not shown: 991 closed ports
+PORT     STATE SERVICE       VERSION
+53/tcp   open  domain        Simple DNS Plus
+88/tcp   open  kerberos-sec  Microsoft Windows Kerberos
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp  open  ldap          Microsoft Windows Active Directory LDAP
+445/tcp  open  microsoft-ds  Microsoft Windows Server 2019
+464/tcp  open  kpasswd5?
+593/tcp  open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+
+Nmap scan report for webserver.local (192.168.1.30)
+Host is up (0.00018s latency).
+Not shown: 998 closed ports
+PORT    STATE SERVICE VERSION
+80/tcp  open  http    Apache httpd 2.4.41
+443/tcp open  https   Apache httpd 2.4.41
+
+Nmap scan report for 192.168.1.40
+Host is up (0.00020s latency).
+Not shown: 996 closed ports
+PORT     STATE SERVICE  VERSION
+22/tcp   open  ssh      OpenSSH 8.4p1 Debian 5 (protocol 2.0)
+80/tcp   open  http     nginx 1.18.0
+443/tcp  open  https    nginx 1.18.0
+3306/tcp open  mysql    MySQL 5.5.5-10.5.9-MariaDB-0
+
+Nmap scan report for 192.168.1.50
+Host is up (0.00022s latency).
+Not shown: 994 closed ports
+PORT      STATE SERVICE VERSION
+135/tcp   open  msrpc   Microsoft Windows RPC
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+3389/tcp  open  ms-wbt-server
+49152/tcp open  msrpc   Microsoft Windows RPC
+49153/tcp open  msrpc   Microsoft Windows RPC
+
+Nmap scan report for 192.168.1.100
+Host is up (0.00016s latency).
+Not shown: 998 closed ports
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 7.4 (protocol 2.0)
+1433/tcp open  ms-sql  Microsoft SQL Server 2019 15.00.2000
+
+Nmap done: 6 IP addresses (6 hosts up) scanned in 38.52 seconds
